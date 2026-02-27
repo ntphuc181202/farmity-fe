@@ -1,0 +1,88 @@
+//------------------------- Welcome card -------------------------
+.card {
+  position: relative;
+  background-color: #fff;
+  box-shadow:
+    0 1rem 2rem rgba(0, 0, 0, 0.3),
+    0 0.6rem 0.6rem rgba(0, 0, 0, 0.2);
+  border-radius: 0.6rem;
+  padding: 1.8rem;
+  height: 100%;
+
+  /*** Background avatar ***/
+  .background-avt {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 28rem;
+    border-top-left-radius: 0.6rem;
+    border-top-right-radius: 0.6rem;
+    background: linear-gradient(rgba(15, 23, 43, 0.5), rgba(123, 125, 131, 0.5)),
+      url(../../assets/images/admin/background-avt.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  .avatar-profile-wrapper {
+    position: absolute;
+    display: flex;
+    top: 23rem;
+    left: 6rem;
+
+    .user-name-wrapper {
+      margin-left: 3rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      margin-bottom: 2.6rem;
+      overflow: hidden;         // Ẩn phần dư thừa
+      text-overflow: ellipsis;  // Thêm "..."
+
+      .user-name {
+        font-size: 3.2rem;
+        margin-bottom: 0.8rem;
+        user-select: none;
+      }
+
+      .user-role {
+        display: inline-flex;
+        color: #52c41a;
+        background: #f6ffed;
+        border-radius: 0.4rem;
+        border: 1px solid #b7eb8f;
+        padding: 0 0.7rem;
+        font-size: 1.3rem;
+      }
+    }
+  }
+
+  .tab-wrapper {
+    margin-top: 46rem;
+  }
+
+  @media (max-width: 768px) {
+    .avatar-profile-wrapper {
+      left: 50%;
+      transform: translateX(-50%);
+      flex-direction: column; 
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+    }
+
+    .user-name{
+      text-align: center;
+    }
+
+    .role{
+     margin: 0 auto;
+    }
+
+    .tab-wrapper {
+      margin-top: 54rem;
+    }
+  
+  }
+}

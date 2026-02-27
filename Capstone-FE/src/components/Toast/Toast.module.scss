@@ -1,0 +1,106 @@
+
+.toast {
+  position: relative;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+  // padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: visible;
+  margin-top: 24px;
+
+  button {
+    margin-top: -10px;
+  }
+}
+
+.success {
+  background-image: url(../../assets/images/Graphics/Green_Background.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: left;
+  color: white;
+}
+
+.warning {
+  background-image: url(../../assets/images/Graphics/Yellow_Background.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: left;
+  color: white;
+}
+
+.error {
+  background-image: url(../../assets/images/Graphics/Red_Background.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: left;
+  color: white;
+}
+
+.info {
+  background-image: url(../../assets/images/Graphics/Blue_Background.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: left;
+  color: white;
+}
+
+.toastIcon {
+  position: absolute;
+  bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 12;
+  color: white !important;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center center;
+  overflow: visible;
+  width: 42px;
+  height: 42px;
+}
+
+.success .toastIcon {
+  background-image: url(../../assets/images/Graphics/Green.png);
+}
+
+.warning .toastIcon {
+  background-image: url(../../assets/images/Graphics/Yellow.png);
+}
+
+.warning svg {
+  margin-bottom: 5px;
+}
+
+.info svg {
+  margin-bottom: 5px;
+}
+
+.error .toastIcon {
+  background-image: url(../../assets/images/Graphics/Red.png);
+}
+
+.info .toastIcon {
+  background-image: url(../../assets/images/Graphics/Blue.png);
+}
+
+.progressBar {
+  background: white !important;
+  height: 4px;
+  border-radius: 4px;
+}
+
+.toastMessage div {
+  margin-left: 32px !important;
+}
+
+.toastDescription {
+  font-size: 12px;
+  margin-left: 32px;
+}

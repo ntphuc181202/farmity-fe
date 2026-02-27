@@ -1,0 +1,146 @@
+.container {
+  padding: 20px;
+  margin: 0 auto;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  text-align: center;
+  font-size: 24px;
+  color: #333;
+  text-transform: uppercase;
+}
+
+.slotDetailItem {
+  font-size: 11px;
+  .subjectName {
+  font-size: 14px;
+  }
+
+  .className {
+    margin-top: 4px;
+    font-weight: 400;
+    font-size: 11px;
+  }
+}
+
+.nameTeacher {
+  text-align: center;
+  color: #1b9cd8;
+  border-radius: 0.4rem;
+  padding: 0 0.7rem;
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+:global {
+  .rbc-header {
+    color: white;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    background-color: #2770a4 !important;
+  }
+
+  .rbc-day-slot.rbc-time-column {
+    padding: 0 0px;
+  }
+
+  .rbc-time-content {
+    border-top: none !important;
+  }
+
+  .rbc-timeslot-group {
+    border-bottom: 1px solid #ddd !important;
+  }
+
+  // .rbc-header + .rbc-header,
+  // .rbc-time-content > * + * > * {
+  //   border-left: 5px solid #ddd !important;
+  // }
+
+  .rbc-allday-cell {
+    display: none;
+  }
+
+  .rbc-time-header-cell .rbc-today {
+    background-color: #04aa6d !important;
+  }
+
+  .rbc-time-slot {
+    color: #74a4c3;
+    // z-index: 1;
+    height: auto;
+  }
+
+  .rbc-event,
+  .rbc-background-event {
+    background-color: #5d8099 !important;
+    color: white !important;
+    padding: 2px !important;
+    border-radius: 6px !important;
+    font-size: 14px !important;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  }
+
+  .rbc-day-slot {
+    padding-top: 5px;
+    padding-bottom: 5px;
+    width: 100%;
+  }
+
+  .rbc-event-label {
+    display: none !important;
+  }
+
+  .rbc-events-container {
+    width: 100%;
+  }
+
+  .rbc-event-content {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .rbc-day-slot {
+    padding-top: 5px;
+    padding-bottom: 5px;
+  }
+
+  .rbc-toolbar {
+    margin-bottom: 10px;
+  }
+
+  // .rbc-calendar {
+  //   font-size: 14px;
+  // }
+
+  // .rbc-toolbar {
+  //   margin-bottom: 10px;
+  // }
+
+  // .rbc-toolbar button {
+  //   padding: 5px 10px;
+  //   border: none;
+  //   background-color: #007bff;
+  //   color: white;
+  //   border-radius: 4px;
+  //   cursor: pointer;
+  // }
+
+  // .rbc-toolbar button:hover {
+  //   background-color: #0056b3;
+  // }
+}
